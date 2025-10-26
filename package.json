@@ -1,7 +1,7 @@
 {
-  "name": "parcel-vanilla-starter",
+  "name": "results-summary-component",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "source": "src/index.html",
   "scripts": {
     "start": "parcel",

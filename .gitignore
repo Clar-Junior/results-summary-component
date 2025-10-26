@@ -1,3 +1,5 @@
 .parcel-cache/
 dist/
 node_modules/
+README-template.md
+style-guide.md
